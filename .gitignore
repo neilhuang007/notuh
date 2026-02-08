@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Tauri
+src-tauri/target/
+
+# Claude Code
+.claude/
+
+# Playwright
+.playwright-mcp/
+test-results/
+playwright-report/
+
+# Debug screenshots
+*.png
+!src/**/*.png
+!src-tauri/**/*.png
